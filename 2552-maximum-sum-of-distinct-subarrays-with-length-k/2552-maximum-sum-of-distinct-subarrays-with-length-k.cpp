@@ -3,8 +3,8 @@ public:
     long long maximumSubarraySum(vector<int>& nums, int k) {
         long Countdif = 0;
         long front = 0;
-        long long sum = 0;
-        long long maxNum = 0;
+        long sum = 0;
+        long maxNum = 0;
         unordered_map<int,int> hash;
         for(int i = 0;i < k;i++){
             hash[nums[i]]++;

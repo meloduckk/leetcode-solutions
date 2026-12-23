@@ -4,7 +4,7 @@ public:
         int left = 0,right = w-1;
         int length = arrivals.size();
         unordered_map<int,int> mp;
-        unordered_map<int,int> rec;
+        vector<int> rec(length+10,0);
         int dump = 0;
         for(int j = 0;j < w;j++){
             if(mp[arrivals[j]] != m)
